@@ -1,0 +1,90 @@
+/* BLP windmill back-to-top — from blp27 / Busy Little Pixels */
+
+.scroll-to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  border: none;
+  background: #000000;
+  color: #ffffff;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(1rem);
+  pointer-events: none;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    background 0.2s ease;
+}
+
+.scroll-to-top.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.scroll-to-top:hover {
+  background: #262626;
+}
+
+.scroll-to-top:focus-visible {
+  outline: 2px solid #dc2626;
+  outline-offset: 3px;
+}
+
+#windmillIcon {
+  width: 35px;
+  height: 40px;
+}
+
+#sail-group {
+  transform-origin: 32.5px 24.5px;
+  transition: transform 1.5s ease-in-out, color 1.5s ease-in-out;
+}
+
+:is(:hover, :focus-visible) > #windmillIcon #sail-group {
+  color: #dc2626;
+  transform: rotate(360deg);
+}
+
+svg #sail-group > rect,
+svg #sail-group > line {
+  fill: none;
+}
+
+:is(:hover, :focus-visible) > #windmillIcon #sail-group > rect,
+:is(:hover, :focus-visible) > #windmillIcon #sail-group > line {
+  fill: currentColor;
+}
+
+@media (min-width: 768px) {
+  .scroll-to-top {
+    right: 2rem;
+    bottom: 2rem;
+  }
+}
+
+@media print {
+  .scroll-to-top {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #sail-group,
+  :is(:hover, :focus-visible) > #windmillIcon #sail-group {
+    transform: none;
+    transition: none;
+  }
+
+  .scroll-to-top {
+    transition: opacity 0.2s ease;
+  }
+}
