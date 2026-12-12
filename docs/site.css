@@ -164,14 +164,34 @@ video {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.2rem;
+  gap: 0.05rem;
 }
 
 .logo {
+  display: inline-block;
   font-weight: 700;
   font-size: 1.05rem;
+  line-height: 1.15;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  transform-origin: left center;
+  transition: transform 0.3s ease-out;
+}
+
+.logo:hover,
+.logo:focus-visible {
+  transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo {
+    transition: none;
+  }
+
+  .logo:hover,
+  .logo:focus-visible {
+    transform: none;
+  }
 }
 
 .logo span {
@@ -179,35 +199,39 @@ video {
 }
 
 .logo__by {
-  font-size: 0.62rem;
+  font-size: 0.56rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
+  color: #737373;
 }
 
-.logo__by span {
+.logo__by-a {
   color: var(--accent);
 }
 
-.site-header .logo__by {
-  color: var(--surface);
+.site-header .logo__by-w {
+  color: #ffffff;
 }
 
-.site-header .logo__by:hover {
-  color: #e5e5e5;
-}
-
-.site-header .logo__by:hover span,
-.logo__by:hover span {
-  color: var(--accent);
-}
-
-.site-footer .logo__by {
+.site-footer .logo__by-w {
   color: var(--ink);
 }
 
-.site-footer .logo__by:hover {
+.logo__by:hover {
+  color: #a3a3a3;
+}
+
+.site-header .logo__by:hover .logo__by-w {
+  color: #ffffff;
+}
+
+.site-footer .logo__by:hover .logo__by-w {
   color: var(--ink-soft);
+}
+
+.logo__by:hover .logo__by-a {
+  color: var(--accent);
 }
 
 .site-nav {

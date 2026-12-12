@@ -2,7 +2,9 @@
 
 **Irish for *basket*.** Ciseán is the storefront product I ship for clients: same core, configured per brand, retailer, or seasonal shop/mobile e-commerce experience.
 
-**Live marketing site:** [cisean.busylittlepixels.com](https://cisean.busylittlepixels.com/) · Conference sibling: [Comhdháil](../comhdhail) · Knowledge sibling: [knowledgebase](../knowledgebase)
+**Live marketing site:** [ciseán.busylittlepixels.com](https://ciseán.busylittlepixels.com/) · Conference sibling: [Comhdháil](../comhdhail) · Knowledge sibling: [knowledgebase](../knowledgebase)
+
+Marketing deploy (`npm run deploy`): static `docs/` on Cloudflare Workers. Canonical host is **ciseán.busylittlepixels.com**; `cisean.busylittlepixels.com` 301s to it (see `worker.js`).
 
 ## Screens
 
