@@ -183,19 +183,31 @@ video {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #737373;
 }
 
 .logo__by span {
   color: var(--accent);
 }
 
-.logo__by:hover {
-  color: #a3a3a3;
+.site-header .logo__by {
+  color: var(--surface);
 }
 
+.site-header .logo__by:hover {
+  color: #e5e5e5;
+}
+
+.site-header .logo__by:hover span,
 .logo__by:hover span {
   color: var(--accent);
+}
+
+.site-footer .logo__by {
+  color: var(--ink);
+}
+
+.site-footer .logo__by:hover {
+  color: var(--ink-soft);
 }
 
 .site-nav {
