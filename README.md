@@ -1,6 +1,6 @@
 # Ciseán
 
-**Irish for *basket*.** A reference storefront companion — catalog, bag, product detail, shopping assistant, and account — built to white-label for events and retail demos.
+**Irish for *basket*.** Ciseán is the storefront product I ship for clients: same core, configured per brand, retailer, or seasonal shop/mobile e-commerce experience.
 
 **Live marketing site:** [cisean.busylittlepixels.com](https://cisean.busylittlepixels.com/) · Conference sibling: [Comhdháil](../comhdhail) · Knowledge sibling: [knowledgebase](../knowledgebase)
 

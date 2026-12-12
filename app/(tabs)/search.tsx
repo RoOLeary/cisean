@@ -4,7 +4,7 @@ import { ScrollView, TextInput, View } from 'react-native';
 
 import { ProductCard } from '@/components/store/ProductCard';
 import { SearchFilters } from '@/components/store/SearchFilters';
-import { PRODUCT_TILE_CART_BLEED, STORE_H_PAD } from '@/components/store/spacing';
+import { PRODUCT_TILE_CART_BLEED, STORE_H_PAD, STORE_ITEM_GAP } from '@/components/store/spacing';
 import { EmptyState, ScreenHeader, SectionLabel, ThemedScreen } from '@/components/ui';
 import {
   defaultSearchSort,
@@ -113,7 +113,7 @@ export default function SearchScreen() {
       paddingHorizontal: STORE_H_PAD,
       paddingTop: PRODUCT_TILE_CART_BLEED,
     },
-    row: { flexDirection: 'row' as const, gap: space.md },
+    row: { flexDirection: 'row' as const, gap: STORE_ITEM_GAP },
     cell: { flex: 1 },
     cellSpacer: { flex: 1 },
     emptyWrap: { paddingHorizontal: STORE_H_PAD },

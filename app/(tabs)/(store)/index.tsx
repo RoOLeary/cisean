@@ -9,7 +9,12 @@ import { ProductCarousel } from '@/components/store/ProductCarousel';
 import { PromoCarousel } from '@/components/store/PromoCarousel';
 import { StoreHeader } from '@/components/store/StoreHeader';
 import { StoreWelcome } from '@/components/store/StoreWelcome';
-import { PRODUCT_TILE_CART_BLEED, STORE_BLOCK_GAP, STORE_H_PAD } from '@/components/store/spacing';
+import {
+  PRODUCT_TILE_CART_BLEED,
+  STORE_BLOCK_GAP,
+  STORE_H_PAD,
+  STORE_ITEM_GAP,
+} from '@/components/store/spacing';
 import { SectionLabel, ThemedScreen } from '@/components/ui';
 import { buildStoreCarousels, productsInCategory, storeGridSectionTitle } from '@/data/storeCatalog';
 import { useStore } from '@/store';
@@ -80,7 +85,7 @@ export default function StoreHomeScreen() {
       paddingTop: PRODUCT_TILE_CART_BLEED,
       paddingBottom: space.xxs,
     },
-    row: { flexDirection: 'row' as const, gap: space.md },
+    row: { flexDirection: 'row' as const, gap: STORE_ITEM_GAP },
     cell: { flex: 1 },
     cellSpacer: { flex: 1 },
     empty: { ...type.body, color: c.slate, textAlign: 'center' as const, padding: space.lg },
